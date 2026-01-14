@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserApp.Domain", "Core\UserApp.Domain\UserApp.Domain.csproj", "{3D65287D-102D-4E50-BE2E-B3C8D03AA15F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserApp.Application", "Core\UserApp.Application\UserApp.Application.csproj", "{957699B3-EE5A-4C4F-933A-E804DE4BD1EA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{1E972C07-55AA-477C-9BD8-20A19ECE0802}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserApp.Infrastructure", "Infrastructure\UserApp.Infrastructure\UserApp.Infrastructure.csproj", "{D926232B-A8B9-4665-B243-E4104D920CF5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserApp.Persistence", "Infrastructure\UserApp.Persistence\UserApp.Persistence.csproj", "{E2457B15-B761-436C-A5A5-A8FD0BC01C00}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{0AA5C360-5B70-4BEA-8F52-B7C44F57E0B7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserApp.API", "Presentation\UserApp.API\UserApp.API.csproj", "{B6303D75-29A6-47D7-93B2-165E66F40638}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3D65287D-102D-4E50-BE2E-B3C8D03AA15F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D65287D-102D-4E50-BE2E-B3C8D03AA15F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D65287D-102D-4E50-BE2E-B3C8D03AA15F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D65287D-102D-4E50-BE2E-B3C8D03AA15F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{957699B3-EE5A-4C4F-933A-E804DE4BD1EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{957699B3-EE5A-4C4F-933A-E804DE4BD1EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{957699B3-EE5A-4C4F-933A-E804DE4BD1EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{957699B3-EE5A-4C4F-933A-E804DE4BD1EA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D926232B-A8B9-4665-B243-E4104D920CF5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D926232B-A8B9-4665-B243-E4104D920CF5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D926232B-A8B9-4665-B243-E4104D920CF5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D926232B-A8B9-4665-B243-E4104D920CF5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E2457B15-B761-436C-A5A5-A8FD0BC01C00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E2457B15-B761-436C-A5A5-A8FD0BC01C00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E2457B15-B761-436C-A5A5-A8FD0BC01C00}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E2457B15-B761-436C-A5A5-A8FD0BC01C00}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B6303D75-29A6-47D7-93B2-165E66F40638}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6303D75-29A6-47D7-93B2-165E66F40638}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6303D75-29A6-47D7-93B2-165E66F40638}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6303D75-29A6-47D7-93B2-165E66F40638}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3D65287D-102D-4E50-BE2E-B3C8D03AA15F} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{957699B3-EE5A-4C4F-933A-E804DE4BD1EA} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{D926232B-A8B9-4665-B243-E4104D920CF5} = {1E972C07-55AA-477C-9BD8-20A19ECE0802}
+		{E2457B15-B761-436C-A5A5-A8FD0BC01C00} = {1E972C07-55AA-477C-9BD8-20A19ECE0802}
+		{B6303D75-29A6-47D7-93B2-165E66F40638} = {0AA5C360-5B70-4BEA-8F52-B7C44F57E0B7}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AC2E2AC9-425A-4FED-8A6E-EF0155AEF7F6}
+	EndGlobalSection
+EndGlobal
